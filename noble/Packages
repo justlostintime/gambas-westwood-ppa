@@ -2351,7 +2351,7 @@ Description: Visual development environment for the Gambas programming language
 
 Package: gambas3-runtime
 Source: gambas3
-Version: 3.22.99+git.20261224.6131b9bd-1westwood2
+Version: 3.22.99+git.20261224.6131b9bd-1westwood3
 Architecture: amd64
 Maintainer: Willy Raets <gbWilly@protonmail.com>
 Installed-Size: 3504
@@ -2359,11 +2359,11 @@ Depends: libc6 (>= 2.39), libffi8 (>= 3.4)
 Conflicts: gambas3-gb-gui, gambas3-gb-gui-opengl
 Breaks: gambas3-gb-hash, gambas3-gb-jit
 Replaces: gambas3-gb-hash, gambas3-gb-jit
-Filename: ./gambas3-runtime_3.22.99+git.20261224.6131b9bd-1westwood2_amd64.deb
-Size: 986768
-MD5sum: ea530c57be79a17560b7b9a422569aa4
-SHA1: 5a5b22f422916ce8b77130b45a10b304989e20f6
-SHA256: 29489579e2c71b43b9797a94de3c8d56fb7eb8e10172991cd7cd6cbd5c059f2d
+Filename: ./gambas3-runtime_3.22.99+git.20261224.6131b9bd-1westwood3_amd64.deb
+Size: 986576
+MD5sum: bd780c847ba1c3a7a6182887ab5a0150
+SHA1: aed3bbb13f276104fbd60626c2dbb6ba32f49b5c
+SHA256: f5090ba0a3502f32a2ab8428c825d1bf1cfe1b3380e49b2671613cf24a6cdd7d
 Section: libdevel
 Priority: optional
 Homepage: https://gambas.sourceforge.net
