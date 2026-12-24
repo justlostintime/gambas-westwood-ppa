@@ -11,6 +11,7 @@ unofficial build, not made by the Gambas project.
 | **JIT compiler** (`gb.jit`) | runs an external C compiler (gcc or clang), which must be installed | compiles inside the Gambas process with [TinyCC](https://repo.or.cz/tinycc.git) (libtcc); no C compiler or C development files needed |
 | **TinyCC** | not included | a private copy in `/usr/lib/gambas3/tcc`, part of the package `gambas3-runtime` |
 | **AppImages made by the IDE** | not compressed with the current development version of appimage-builder | compressed with gzip, less than half the size in our test |
+| **`Quit` in a `Catch`** of a `Fast` function | can abort with "Stack mismatch in JIT function", depending on the C compiler and its options | fixed |
 
 - Programs run without a C compiler. The IDE still installs gcc, because the tools it uses to make packages need it.
 - To use gcc for the JIT as in standard Gambas, install it and set the environment variable `GB_JIT_CC=gcc`.
@@ -23,7 +24,7 @@ Everything else is Gambas as its developers publish it.
 ## Kept in sync with Gambas
 
 New versions of Gambas master are merged in, then the packages are built and tested again before they are published
-here. The version shows the Gambas it is made from: `3.22.99+git.20261223.d32c5365` is the Gambas commit `d32c5365`
+here. The version shows the Gambas it is made from, for example: `3.22.99+git.20261223.d32c5365` is the Gambas commit `d32c5365`
 of 23 December 2026.
 
 **The changes are temporary.** They are meant for Gambas itself. As soon as Gambas includes one of them, it is no
