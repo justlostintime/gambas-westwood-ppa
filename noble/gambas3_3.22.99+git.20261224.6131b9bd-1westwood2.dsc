@@ -5,7 +5,7 @@ Binary: gambas3, gambas3-dev-tools, gambas3-gui, gambas3-gui-opengl, gambas3-gui
  gambas3-gb-report2, gambas3-gb-sdl, gambas3-gb-sdl-sound, gambas3-gb-sdl2, gambas3-gb-sdl2-audio, gambas3-gb-settings, gambas3-gb-signal, gambas3-gb-term, gambas3-gb-term-form, gambas3-gb-util, gambas3-gb-util-web, gambas3-gb-v4l, gambas3-gb-vb, gambas3-gb-web, gambas3-gb-web-feed, gambas3-gb-web-form, gambas3-gb-web-gui, gambas3-gb-xml, gambas3-gb-xml-html, gambas3-gb-xml-rpc, gambas3-gb-xml-xslt, gambas3-gb-xml2,
  gambas3-gb-xml2-xslt
 Architecture: any all
-Version: 3.22.99+git.20261224.6131b9bd-1westwood1
+Version: 3.22.99+git.20261224.6131b9bd-1westwood2
 Maintainer: Willy Raets <gbWilly@protonmail.com>
 Homepage: https://gambas.sourceforge.net
 Standards-Version: 4.5.0
@@ -132,10 +132,10 @@ Package-List:
  gambas3-scripter deb libdevel optional arch=all
 Checksums-Sha1:
  619ba3be53b466f270580fe79b6d2f6d4151ab3e 23006933 gambas3_3.22.99+git.20261224.6131b9bd.orig.tar.gz
- 43c5f7fe67b51058e7403e03bfd1add534ea4688 810196 gambas3_3.22.99+git.20261224.6131b9bd-1westwood1.debian.tar.xz
+ 1c6dafece80687dfd92b6b556ad3bd026ae5441b 811524 gambas3_3.22.99+git.20261224.6131b9bd-1westwood2.debian.tar.xz
 Checksums-Sha256:
  9967f2d08214cb304ecca3b79cb7e6e5e2f862162410f0d3191cbedee0c0ef93 23006933 gambas3_3.22.99+git.20261224.6131b9bd.orig.tar.gz
- ecc5e37d3b2c277476fddaf4b00b8f8f5f0b08ae5d2608c67fce7463bfb99db1 810196 gambas3_3.22.99+git.20261224.6131b9bd-1westwood1.debian.tar.xz
+ ba3b631852d5950d319c28b0a3f558c2189e78ae5f9548837757bd1d7a3f2700 811524 gambas3_3.22.99+git.20261224.6131b9bd-1westwood2.debian.tar.xz
 Files:
  21c43f42e70cff4f7f72c98b39c17ddf 23006933 gambas3_3.22.99+git.20261224.6131b9bd.orig.tar.gz
- a264f41d1184e98c67226be9ef1f3007 810196 gambas3_3.22.99+git.20261224.6131b9bd-1westwood1.debian.tar.xz
+ 5d7397199a723661f5f6e3a4b44c3f55 811524 gambas3_3.22.99+git.20261224.6131b9bd-1westwood2.debian.tar.xz
