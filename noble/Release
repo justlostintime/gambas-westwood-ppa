@@ -1,0 +1,17 @@
+Architectures: amd64
+Date: Thu, 24 Dec 2026 16:37:16 +0000
+Label: gambas-westwood
+Origin: gambas-westwood
+Suite: noble
+MD5Sum:
+ 7da9d427fc17852364602d47b0f47719           132397 Packages
+ 0eb3a95be5ac0019103939222b731898            20193 Packages.gz
+SHA1:
+ 45d8bc8e502cecf26b10b8aa1b58b5f8559fc040           132397 Packages
+ 302621e5dc18d05254daa172965c6b4948771f62            20193 Packages.gz
+SHA256:
+ 06876991a90a0b9930b3b52b762eb66fd85be55b41c872673ea6c7ba2f2c71ab           132397 Packages
+ 6645aec764ac4c1a75af9efa8a4a2594576ef2764675b5be18cfb1417a9b96da            20193 Packages.gz
+SHA512:
+ 09e233501f7dc53d6f58c9e489ffe303e4333ecc8855d0b8992799d2d4b72ebe3b10c939057a44d916abf1142595b6ce6c8d30e3ade7fcdb8a9e59856d77e9f0           132397 Packages
+ 46ba0c03b01ff6ce83db23b31b520bad6fe9630a3d776252f5a6efcdc5d26f161f99577a4d12374500f763c371a205c6e92cd5b9397ff59fbd84891b3d27018b            20193 Packages.gz

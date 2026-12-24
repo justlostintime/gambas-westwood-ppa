@@ -1,0 +1,2396 @@
+Package: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 23
+Depends: gambas3-dev-tools (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-args (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-cairo (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-chart (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-clipper (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-clipper2 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-complex (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-compress (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-compress-bzlib2 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-compress-zlib (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-compress-zstd (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-crypt (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-data (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db-mysql (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db-odbc (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db-postgresql (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db-sqlite3 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2-mysql (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2-odbc (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2-postgresql (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2-sqlite3 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-dbus (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-dbus-trayicon (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-desktop (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-desktop-x11 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-eval-highlight (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-dialog (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-editor (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-htmlview (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-mdi (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-print (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-stock (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-terminal (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gmp (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gsl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gtk (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gtk-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gtk3 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gtk3-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gtk3-webview (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-highlight (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-httpd (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image-effect (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image-imlib (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image-io (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-inotify (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-libxml (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-logging (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-map (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-markdown (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-media (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-media-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-memcached (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-mime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-mongodb (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-mysql (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-ncurses (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net-curl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net-pop3 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net-smtp (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-openal (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl-glsl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl-glu (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl-sge (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-openssl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-option (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-pcre (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-pdf (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-poppler (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5-ext (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5-webkit (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5-webview (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt6 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt6-ext (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt6-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt6-webview (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-report (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-report2 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-scanner (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-sdl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-sdl-sound (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-sdl2 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-sdl2-audio (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-settings (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-signal (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-term (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-term-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util-web (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-v4l (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-vb (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-web (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-web-feed (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-web-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-web-gui (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml-html (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml-rpc (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml-xslt (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml2 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml2-xslt (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gui (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gui-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gui-webview (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-ide (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-scripter (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 9052
+MD5sum: 2bf680499b53ed7aa36c2d5dc9fb7323
+SHA1: 9fbaa4e24e8aa614aa187880a0ced6d74aecf90f
+SHA256: 32036b911813c060d64d79888a5601ad2aadb602527302e75aa85e1659a567ee
+Section: devel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Complete visual development environment for Gambas
+ Gambas is a free development environment based on a Basic interpreter
+ with object extensions, like Visual Basic(tm) (but it is NOT a clone!).
+ With Gambas, you can quickly design your program GUI, access MySQL or
+ PostgreSQL databases, pilot KDE applications with DCOP, translate your
+ program into many languages, and so on...
+ .
+ This package doesn't include anything: it is a metapackage that installs the
+ IDE and all the available Gambas components and tools.
+
+Package: gambas3-dev-tools
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 514
+Depends: libc6 (>= 2.38), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Breaks: gambas3-dev (<< 3.15.0), gambas3-devel (<< 3.19.6)
+Replaces: gambas3-dev, gambas3-devel
+Filename: ./gambas3-dev-tools_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 193744
+MD5sum: cfd61afe33779d37f6f17e0d66aa65ae
+SHA1: 5fdfd1103094cf198fd7a6b15778fc08c5245fe0
+SHA256: 3153bd528fc4484d80a42e2706291ef500aeda22956fa1086c61aae7efdda10e
+Section: devel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas compilation tools
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package includes all tools needed to compile Gambas projects without having to install the complete development environment. It includes the Gambas compiler, archiver, informer and help generator.
+
+Package: gambas3-gb-args
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 46
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-args_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 16506
+MD5sum: 93f33c8a1dc1835fa34424a6013e752e
+SHA1: b3b45d53bfca3ade049ff17b55cb7b5a5307748d
+SHA256: e880c6759e56dbfe77e00415a3921e126f20c7c2ebf32783364c1fcdc39a05cc
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas arguments parser
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides a command-line options analyzer, that automatically handles the '--help' option.
+
+Package: gambas3-gb-cairo
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 101
+Depends: libc6 (>= 2.4), libcairo2 (>= 1.10.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-cairo_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 22710
+MD5sum: bd454a98c8bc729d75c5d73397e51755
+SHA1: 140df10ff8f4c353c2fc54590efd2db2197a6f3b
+SHA256: 376579d67f2cf2aa1f52c5d0e4a84abc33646837ed720307a9f64fa06a4be14a
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas bindings for cairo
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component includes Gambas bindings for the cairo graphics library.
+
+Package: gambas3-gb-chart
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 120
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-chart_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 33850
+MD5sum: dba02ffde8a19af99fe0a37fb10372c5
+SHA1: f709705c766d51660b8200370ccc991615fa3f32
+SHA256: 13f01adc60899b33e91347c046a96ae1f05da682f562492012d1290c922dc0a6
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas charting component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This is a native Gambas component to draw charts.
+
+Package: gambas3-gb-clipper
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 175
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 11), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-clipper_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 68486
+MD5sum: e69da93c91d02fad85ced5bcc79111c9
+SHA1: 1cdcc6a5f1283c855fd8699b4da055799ed14530
+SHA256: feb5cda281a3e61bc7d794541bdce1a5777b659b220ef16b22aebaf5c8137850
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Clipper component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an interface to the Clipper library.
+ This component is deprecated.
+
+Package: gambas3-gb-clipper2
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 207
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-clipper2_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 80932
+MD5sum: be07070cc65882195374783acc039b5a
+SHA1: 46ed5fd21a47bfe20b7597fbd1d42e553cefa64a
+SHA256: 0bf85d1f310f5b6c429b33e8a846e5924fe6ff4054ff76d2f5912eb8b885545a
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Clipper2 component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an interface to the Clipper2 library.
+
+Package: gambas3-gb-complex
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 51
+Depends: libc6 (>= 2.35), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-complex_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 14078
+MD5sum: 6928e23572d635531cfbd543549a01d9
+SHA1: 658b5cb6a6deafa558789f9aeccfc8325f1f7f88
+SHA256: 495d5f267cbaab2fb7f9e153e758ef4aab0a424e696be95679415bd5b2e22cbc
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Complex component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component brings complex numbers support to the interpreter.
+
+Package: gambas3-gb-compress
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-compress_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 12042
+MD5sum: 6dfcb5dd1ca935cf2e0fc96f52833983
+SHA1: 3437f136645238edc98f60deefcd382ded97ffaf
+SHA256: 3280cdff8d02c0e29dac44d6007f84fc6f32dc0721e5b6df0014df14ec90c4af
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas compression component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component have the needed base libraries for the rest of compression components.
+
+Package: gambas3-gb-compress-bzlib2
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 45
+Depends: libbz2-1.0, libc6 (>= 2.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-compress (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-compress-bzlib2_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 12122
+MD5sum: 0929879c1150ddacd84596feeda6f826
+SHA1: 5fd10e4fd959fdf7a619306bf06f9b3f9416bdc8
+SHA256: d9f717f4b220e9edd322e12afd7e15bccf3396683342fe36a64799c91d14ee5e
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas bzlib2 component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to compress/uncompress data or files with the bzip2 algorithm.
+
+Package: gambas3-gb-compress-zlib
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 45
+Depends: libc6 (>= 2.4), zlib1g (>= 1:1.2.3.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-compress (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-compress-zlib_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 12044
+MD5sum: 699e47e5f6b730dbb640bf90ce5205b3
+SHA1: 1a1a28e2a0816f0af4ef5f5d6f3af0c1d70d755d
+SHA256: 597aebbb9acb923c99c235d2dc3818365be276c75bd854336d356f498b9da6ab
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas zlib compression component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to compress/uncompress data or files with the gzip and PKZIP algorithm.
+
+Package: gambas3-gb-compress-zstd
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 44
+Depends: libc6 (>= 2.4), libzstd1 (>= 1.5.5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-compress (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-compress-zstd_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 11896
+MD5sum: 28da79d18534f5e0a7327b93e5f133bb
+SHA1: 49a97c2a5eb4b5317a689378c91898c81224c9e9
+SHA256: f2214be25f376378d97e864aaeac47e27076704f409973eed2c79f561a9f8ccc
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas zstd component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to compress/uncompress data or files with the zstd algorithm.
+
+Package: gambas3-gb-crypt
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.4), libcrypt1 (>= 1:4.1.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-crypt_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 11380
+MD5sum: 17b9769f11f952757fc65a2f43940ab1
+SHA1: d9f8f1cf61b30fa79a399373d828080eece96b5e
+SHA256: 7e91063522c00c004b1def01cc1ccf1a1f0ca583fec27f565584d42fccf4e36a
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas crypt encryption component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to use the 'crypt()' glib function in gambas.
+
+Package: gambas3-gb-data
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 127
+Depends: libc6 (>= 2.14), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-data_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 36648
+MD5sum: 7e72705b9adb37d10130f8fcf932f987
+SHA1: 4953a2635a21852586ce64b4e5c2bf14f957210e
+SHA256: 33fa71014344dc9428b44d2b739ffe7383d9914a842115b28f1f8bbb64fd1dd5
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas abstract datatypes component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides abstract datatypes implementations for Gambas.
+
+Package: gambas3-gb-db
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 138
+Depends: libc6 (>= 2.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 47264
+MD5sum: a327563dfd876c92eea1d5371a8f134d
+SHA1: 91b6df5f83de44433471be29494d2809713af1a4
+SHA256: e297ccbabe7165125e165357fd3bbc074b34e21f5df16c274b55d10c904a2268
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas database access common libraries (deprecated version)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides the needed common libraries for data access.
+ This component is deprecated.
+
+Package: gambas3-gb-db-form
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 200
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db-form_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 59530
+MD5sum: f6d373f6b41ad2d00728e0c4b3157537
+SHA1: 86be37a99c09c8e380ca5ca06625b97762c84a66
+SHA256: 4f465c0e517de4c5017cf3ba31c6335caeb41da9b7456099946dc9c56bf1a8e0
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas database bound controls (deprecated version)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This is a native Gambas component that provides data bound controls.
+ This component is deprecated.
+
+Package: gambas3-gb-db-mysql
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 70
+Depends: libc6 (>= 2.7), libmysqlclient21 (>= 8.0.11), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db-mysql_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 22660
+MD5sum: a50aa50ccda08cff6c25d87dad8f5475
+SHA1: 943f108fad084a2e1345777eaea04c0d0188899d
+SHA256: cfd976b266da74e5b78c1e0cf4f040a2eb77b090ee9d231b3389818db575c49b
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: MySQL driver for the Gambas database (deprecated version)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to access MySQL databases.
+ This component is deprecated.
+
+Package: gambas3-gb-db-odbc
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 65
+Depends: libc6 (>= 2.14), libodbc2 (>= 2.3.1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db-odbc_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 20554
+MD5sum: 124a829dce7c8b59cf155cbe5e0d42ea
+SHA1: aed7dfeffcafc2dd8263be12c1ee8def7f0a4a63
+SHA256: 8a3f4503a9c2cec86ac9260ad8bf69f4bc6e506a3b8dac681f1bfaa0849ecaba
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: ODBC driver for the Gambas database (deprecated version)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to access to databases via unixODBC drivers from Gambas code.
+ This component is deprecated.
+
+Package: gambas3-gb-db-postgresql
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 81
+Depends: libc6 (>= 2.7), libpq5 (>= 9.0~), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db-postgresql_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 22204
+MD5sum: 056fe6a4030100c22d3fc79be7707a9c
+SHA1: e6353b8f84e2f3beab9f88411b06580fa311388a
+SHA256: 4f111bfc36fa0c3925e3ba1a5ac327503abb4c64b87e21c63fa9bd7de6d3679a
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: PostgreSQL driver for the Gambas database (deprecated version)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to access PostgreSQL databases.
+ This component is deprecated.
+
+Package: gambas3-gb-db-sqlite3
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 73
+Depends: libc6 (>= 2.33), libsqlite3-0 (>= 3.5.9), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db-sqlite3_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 23468
+MD5sum: e94bb4f1ffb571b0cd7f2c0db5ed5566
+SHA1: 81d815e8ac0b1bcb1d195b5f3781ce30db84a414
+SHA256: 121ea5a26944338d8958478464738bff96367499014fc4754d25d11af0d7ba1c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas sqlite3 driver database (deprecated version)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to access sqlite3 databases.
+ This component is deprecated.
+
+Package: gambas3-gb-db2
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 157
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db2_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 43326
+MD5sum: 671d57175bac07b026c886d26a0f8ae1
+SHA1: 490e0f9a364af9f84bf498dedb97fa90b0cbef67
+SHA256: e994f6f006d5e0f26502a10f8d3d35263a7af10397501b288b0b79f995239ceb
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas database access common libraries
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides the needed common libraries for data access.
+
+Package: gambas3-gb-db2-form
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 202
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db2-form_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 61404
+MD5sum: 57c085de9ac6a3dc45ae66190c409d42
+SHA1: 4b7707525121d1592ef44359092cd9f10b6e7931
+SHA256: 8065ac65e4a230d2d57812e3d07ec518d1b08dbe96dd80008c797d19bd801557
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas database bound controls
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This is a native Gambas component that provides data bound controls.
+
+Package: gambas3-gb-db2-mysql
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 81
+Depends: libc6 (>= 2.7), libmysqlclient21 (>= 8.0.11), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db2-mysql_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 26772
+MD5sum: c656821cc082b07116b879c7dbca6b61
+SHA1: 79aac5ca11939069170186ace6f7102f7e3923be
+SHA256: 748c4d7e2de960fafac0b3ea9efa6359271d7d620b679c2a049e1487f3c345c8
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: MySQL driver for the Gambas database
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to access MySQL databases.
+
+Package: gambas3-gb-db2-odbc
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 83
+Depends: libc6 (>= 2.7), libodbc2 (>= 2.3.1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db2-odbc_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 25432
+MD5sum: c9f15d825d1cbcc633b58cc99093dcef
+SHA1: 44a38c4a788c77d000e408e7a4543d2cf738b6aa
+SHA256: fa61fb27bc94677f18b38758a8f36a63908639ff51b5c41dd7da52ca90003280
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: ODBC driver for the Gambas database
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to access databases via unixODBC drivers.
+
+Package: gambas3-gb-db2-postgresql
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 84
+Depends: libc6 (>= 2.7), libpq5 (>= 9.0~), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db2-postgresql_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 26756
+MD5sum: 6e89be00fcdd3a271498fe00d1e0389f
+SHA1: 148aedafc4b8751d9151de4559d890704a5c5370
+SHA256: dc00b82ae99962d599c0fead00cd8a01cab785b90bfc9081514f45b1766c0c01
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: PostgreSQL driver for the Gambas database
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to access PostgreSQL databases.
+
+Package: gambas3-gb-db2-sqlite3
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 84
+Depends: libc6 (>= 2.14), libsqlite3-0 (>= 3.5.9), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-db2-sqlite3_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 27298
+MD5sum: 3c72ccc4630d5bff3e494c0096a7e4d8
+SHA1: a9900371449d0e74e1e308cf896420fdabb4c927
+SHA256: 0a8b6b744c772453fa8d6df73f5d364c014f1cca68d4206453fe620640d47d3c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas sqlite3 driver database
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to access sqlite3 databases.
+
+Package: gambas3-gb-dbus
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 141
+Depends: libc6 (>= 2.4), libdbus-1-3 (>= 1.9.14), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-dbus-trayicon (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-dbus_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 42656
+MD5sum: 205604b430bb18c65477c764e87dfe3d
+SHA1: 8c7986d675dc06c9d3f11981b26209a27af5e49b
+SHA256: d4018b340e94492477abb2c06439c99eb9f8b7f7e966ead9fdea89c2457c7c5b
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas bindings for DBUS
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component includes Gambas bindings for the DBUS system.
+
+Package: gambas3-gb-dbus-trayicon
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 80
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-dbus (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-dbus-trayicon_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 29478
+MD5sum: e8cdb386692da957bbb4547afae98d36
+SHA1: 94038341cbfa8b2faf6566c850f4f4ddb3a65447
+SHA256: aa0a5e88a140a5182a70f041f7deae0a940ff9714268af3a4a10984fe5635769
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas support for KDE & Unity tray icon DBus protocols
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component implements the DBus tray icon protocol and exports the tray icon menu with the DBus menu protocol.
+
+Package: gambas3-gb-desktop
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 400
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1), xdg-utils
+Filename: ./gambas3-gb-desktop_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 74970
+MD5sum: 6c2aa9667f0f5c6668bc788a6e0e4a37
+SHA1: 0d23150aa02b6aabf8dd7dee24fdd51f5734f7f1
+SHA256: e305cedd3fb81e413f3601f80e7049ca7daa60b06defe00b30dd6804ad62569a
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas desktop compatibility component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides a common interface to access some standard desktop features. The Portland project (http://portland.freedesktop.org/wiki/) xdg utilities are used.
+
+Package: gambas3-gb-desktop-x11
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 115
+Depends: libc6 (>= 2.14), libx11-6, libxtst6, gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-desktop (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-desktop-x11_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 40656
+MD5sum: 1d396b7724cb0085cb256d103002e52b
+SHA1: 0ffeb1d9e399d675ce2e11a79d7231b04d5fe66a
+SHA256: f9d4584f0fbc765777ed876021764dccf6f3c576ea83c0137b61cc09a7e733e6
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: X11 support for the desktop compatibility component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides X11 support for the 'gambas3-gb-desktop' package.
+
+Package: gambas3-gb-eval-highlight
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 178
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-eval-highlight_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 52556
+MD5sum: 4c0a85f84bcf924cabddf020d91f0e06
+SHA1: c385b0957414938240faa71efbdd67759a812925
+SHA256: fde59fa6adf1a9c36da5dee3ec62990b3b4476225b172356465b006c4b74a963
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas syntax highlighting component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component includes the component for syntax highlighting.
+ This component is deprecated.
+
+Package: gambas3-gb-form
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 1022
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-form_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 296046
+MD5sum: e5fce502999cc05a1c0206e3df2efd7d
+SHA1: ad9bae21e80f3ac91a79c75a93734cfc19252c1b
+SHA256: f941b170aa2fe0bff5102aa5dd2cac22695bf81b75e11785e035f23ba383f88c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GUI controls component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides many useful controls for the GUI components.
+
+Package: gambas3-gb-form-dialog
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 61
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-form-dialog_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 18326
+MD5sum: 554e79ef2f849bb7e5e2298a227d4912
+SHA1: 5ca37f1a5175a7d65dc6b1248561ca05ceb38a6c
+SHA256: 3ba75ca1fcc70cbfbb7c7c3a4447276e37a2705eccb29b3a7e5ef26fadf87d4c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas enhanced standard dialogs component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides enhanced versions of the standard dialogs.
+
+Package: gambas3-gb-form-editor
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 303
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-highlight (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-form-editor_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 77636
+MD5sum: 617d94b1bedd4ad2e11ced54ba0a0e2c
+SHA1: 9889a1ae90f7f5c50f9b190e40eb4b3e35871584
+SHA256: 488b011086450bc7cbe009efffa37daf0254a2c6ee36ca9a8939db901507636a
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Text Editor component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component implements the TextEditor control.
+
+Package: gambas3-gb-form-htmlview
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 1745
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-form-htmlview_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 583062
+MD5sum: 68c2f383c55906906807bc83b4945053
+SHA1: 68ff5226f991fbb16a87af1e7b94c8cc055f655d
+SHA256: 0937b3ec27276dc31699bb531d8873a0174684aed2d794b7c859a58131e0f549
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: HTML viewer based on the litehtml library
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides provides a lightweight HTML viewer.
+
+Package: gambas3-gb-form-mdi
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 194
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-settings (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-form-mdi_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 56224
+MD5sum: c73395402e17c54ba768b55d133368c4
+SHA1: a047aa7ecd333a97bc7f9c2d4232537fd2b0d0f4
+SHA256: e80996dc3d573a9a684fb6c741dc3c1956a45d2ee605493db94ceedb3f7df58f
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas multiple document interface management component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component implements the Workspace control.
+
+Package: gambas3-gb-form-print
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 74
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-form-print_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 22760
+MD5sum: 7572f4ef48633b1a7f16e72d064c9f13
+SHA1: bd7dd5a2d3b5fc98e7618431601dd07b13d3cf46
+SHA256: 413a3edcdd7f6d9a0808f0373d6661cd97fb797b4630f2a8116cddf1f00cf8e9
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas generic preview and printing
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component includes a generic preview and printing dialog.
+
+Package: gambas3-gb-form-stock
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 5013
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-form-stock_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 3843042
+MD5sum: 30515159fcda3d864a8b607791e4469a
+SHA1: b84eec80b1373d5c72e822bd61c0f42a53b514be
+SHA256: 1c359b633c4681d66d6dd23f2091c49c765174fc7f93f12fe98d20909fabc227
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas form stock and flag icons
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides stock and flag icons.
+
+Package: gambas3-gb-form-terminal
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 206
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-term (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-form-terminal_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 58040
+MD5sum: 887720b91f5a825dddbbc964d58a4ce1
+SHA1: 087914588dd7db89a5d1a00526b93c5f9ec6326e
+SHA256: bf9f98d31e60c9ede8b67a8f9476af4375e853d3f74bf88afdbf03c9f7d5b26f
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas terminal emulator
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides a VT-100 terminal emulator control that you can put anywhere in your application.
+
+Package: gambas3-gb-gmp
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 77
+Depends: libc6 (>= 2.4), libgmp10 (>= 2:6.3.0+dfsg), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-gmp_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 18674
+MD5sum: f9beb63b5c36be18342c2eb6c2bc043f
+SHA1: e05a2934398fe859039a698ff470195f358f389d
+SHA256: cb530b87bae2bbde1b5e898d381301a3e4241dbc4cb1f97d4560a4f30d14bdbc
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GMP component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an interface to the GNU Multiple Precision Arithmetic Library.
+
+Package: gambas3-gb-gsl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 134
+Depends: libc6 (>= 2.14), libgsl27 (>= 2.7.1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-gsl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 36086
+MD5sum: d57d976383ee17b6c3a1298f9b2cd1a1
+SHA1: 68a18cda32876195b9a1383a40f45870ae88a070
+SHA256: 4f77f0a3d560972e70032d16148128e62a4ec5189f0bf9f14d043a5c993dda71
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GNU Scientific Library component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to use the GNU Scientific Library.
+
+Package: gambas3-gb-gtk
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 681
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.10.0), libfribidi0 (>= 0.19.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.42.0), libgtk2.0-0t64 (>= 2.24.0), libice6 (>= 1:1.0.0), libpango-1.0-0 (>= 1.32.4), libpangocairo-1.0-0 (>= 1.14.0), librsvg2-2 (>= 2.46.0), libsm6, libstdc++6 (>= 5), libx11-6, gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-gtk_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 200032
+MD5sum: d1e1fb18728c8a567d4c19da21c068ed
+SHA1: da6fa57a78292a2a537a333c721a824166b13490
+SHA256: 3b8734e50a3ff5f2c5b39a54cb1d90954707a16129bdd18a47ca6002e35dcb8c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GTK+ component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ These are the GTK+ components for Gambas.
+ This component is deprecated.
+
+Package: gambas3-gb-gtk-opengl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.2.5), libgl1, libglib2.0-0t64 (>= 2.12.0), libgtk2.0-0t64 (>= 2.8.0), libgtkglext1, gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gtk (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-gtk-opengl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 11046
+MD5sum: fe8c075f892b5d5c75e7431016f7c7b6
+SHA1: 37ff8799762699ecb3316a3a016cde8fde715743
+SHA256: a586099fa0d7371fdf53647ea58db6f6f84c2185009aa9c16d3bd9f633578c2c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GTK+ OpenGL component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to use OpenGL in GTK+ applications.
+ This component is deprecated.
+
+Package: gambas3-gb-gtk3
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 730
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.10.0), libfribidi0 (>= 0.19.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.38.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.32.4), libpangocairo-1.0-0 (>= 1.14.0), librsvg2-2 (>= 2.46.0), libstdc++6 (>= 5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Breaks: gambas3-gb-gtk3-wayland, gambas3-gb-gtk3-x11
+Replaces: gambas3-gb-gtk3-wayland, gambas3-gb-gtk3-x11
+Filename: ./gambas3-gb-gtk3_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 215614
+MD5sum: dbfd27521084282f9ea5c3e960010d52
+SHA1: 0731d80a4e710c163ebc8b7062c577574be3fd78
+SHA256: 7308e3e680cec9fdb0279f22331a56c909bc65c0cf7a11b41a179153c41e7383
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GTK+3 component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ These are the GTK+3 components for Gambas.
+
+Package: gambas3-gb-gtk3-opengl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.2.5), libgl1, libglib2.0-0t64 (>= 2.12.0), libgtk-3-0t64 (>= 3.16.2), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gtk3 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-gtk3-opengl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 10528
+MD5sum: dd29e78591e133cc765d3ecb37b2e3db
+SHA1: 7ab1024293164803532cc7663788af2f20bf0cd5
+SHA256: 181cea55355d787d71d8e1ec8b815314de493e24b209ea5348bb608750459d39
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GTK+3 OpenGL component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to use OpenGL in GTK+3 applications.
+
+Package: gambas3-gb-gtk3-webview
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 85
+Depends: libc6 (>= 2.4), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.12.0), libgtk-3-0t64 (>= 3.13.7), libjavascriptcoregtk-4.1-0, libwebkit2gtk-4.1-0 (>= 2.39.90), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-gtk3 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-gtk3-webview_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 20824
+MD5sum: f37ab361066a331646293194c784aac0
+SHA1: 9fddb6932d8806d85b69acae0cfd964342495e73
+SHA256: 9ae11fcbe011f972dfd70b4615c42777e33034625654f57c2ccbe984cdb6a4d3
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GTK+3 web browser component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides a GTK+3 web browser based on webkit2gtk.
+
+Package: gambas3-gb-highlight
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 187
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-pcre (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-dev-tools (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-highlight_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 57326
+MD5sum: 95d08546c1172c99b03e5ec411a3c0c8
+SHA1: 0a70c54c521c8098e10501b2d97d7167a7279ddb
+SHA256: d97af446471790afc76a0fc100505106eac32bb8cb677762873f6ba8d1c4e2a2
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas syntax highlighting component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides syntax highlighting routines. Highlighting is defined by description files using a rather simple specific syntax.
+
+Package: gambas3-gb-httpd
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 111
+Depends: libc6 (>= 2.38), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-httpd_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 35658
+MD5sum: 4c056f555469e25138485c9951ed7082
+SHA1: 018c769e75ef389dcc90bb59da028434ae9052e9
+SHA256: 808f2ac6d9037cd36cf072a0c39e186a775e87eacea14987e1a0a32cf2d0083e
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas embedded HTTP server
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an embedded HTTP server for debugging web applications.
+
+Package: gambas3-gb-image
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 183
+Depends: libc6 (>= 2.29), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-image_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 68242
+MD5sum: 33e56de0d678ca7bda5aa0c23da3053c
+SHA1: c80cab373b743528f4b8ed1c4bf3282826aea320
+SHA256: ba478b3f76066a285a6fc9e2a5fbbddf1943d73d74f53ba4c4c7a193a14c2741
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas image and color management
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides common image and color management for all other components and a few image manipulation routines.
+
+Package: gambas3-gb-image-effect
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 122
+Depends: libc6 (>= 2.29), libstdc++6 (>= 13.1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-image-effect_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 46380
+MD5sum: 43424af2aec1fe79e6e419ababa15986
+SHA1: 9e103a1ab35fcf5218ca4c55d0e8102997f592c8
+SHA256: 8bdf3e9702185735091bcac7c0acb4fc678430e9254878fc02688238e000f91c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: More image effects routines for Gambas
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides more image effects routines for the 'gb.image' component.
+
+Package: gambas3-gb-image-imlib
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 50
+Depends: libimlib2t64 (>= 1.4.5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-image-imlib_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 11670
+MD5sum: 1d37f9d5fab5864856223a25c2f7c4aa
+SHA1: 1c609e7d32df923dd190151d37a091f4381e47c9
+SHA256: 4db74b7d4a018d6f2aae2f5183061c5b9174c047f5dbe2954163ee644806b3a3
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas bindings for the Imlib2 image library (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides bindings to the Imlib2 image library.
+ This component is deprecated.
+
+Package: gambas3-gb-image-io
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.12.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-image-io_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 12236
+MD5sum: 2eba613fac029f4193546443c489cb26
+SHA1: 0baaac673529fffd70f212bdf1e3ed958f679ba8
+SHA256: 73ffa8c33ad4fb1db03bab900a2705ef691fcd0b339e74f4c9f90e0acc75ef13
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas image loading and saving routines
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides image loading and saving routines.
+
+Package: gambas3-gb-inotify
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 53
+Depends: libc6 (>= 2.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-inotify_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 13392
+MD5sum: 16ed545576b1d8e9c74aaa21c81763ad
+SHA1: 3029244ec5a8c34209e996a700bcf7b5c35e1946
+SHA256: 71f53fe38522caf91912b60b21826f7b0a3c7f0c2ec96460f8a82dbff3ffd5c5
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas inotify component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component brings a Linux-specific inotify interface for Gambas.
+
+Package: gambas3-gb-libxml
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 79
+Depends: libc6 (>= 2.14), libxml2 (>= 2.7.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-libxml_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 19224
+MD5sum: 8908bccf96560db18013e33401eecc7f
+SHA1: 4f9b27a2b94dd59700fcb34461ba22a0b4211a8e
+SHA256: cbf6085706bc1e31b4b02f944b30ae0e9bf277fec954b306bb438ba3306fe323
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas libxml component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component brings the power of the libxml libraries to Gambas.
+ This component is deprecated.
+
+Package: gambas3-gb-logging
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 55
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-logging_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 19160
+MD5sum: e339689a0ee0e27f903b3ee8efd4c4dc
+SHA1: 4c3987b4c07b144c94e6791119a5f60328b7c2be
+SHA256: bbaacf60f5c08d426da5cf445bf118f2a795606a51da331202d467432fe2bc6b
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas logging system component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component brings a flexible logging system for Gambas applications.
+
+Package: gambas3-gb-map
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 172
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net-curl (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-map_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 51170
+MD5sum: d6b28fa4687cb2c814c62ccab22d3ea8
+SHA1: ca0a64b7b383a1d78a43adc7af67c40ec0aff6de
+SHA256: 8545a65adfb9ba3e6bb3710f87a5eb3d50bddfa4067ba78ee393327a0cd41920
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas online map viewer
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to display maps from many different sources (Google Maps, OpenStreetMap).
+
+Package: gambas3-gb-markdown
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 66
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-markdown_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 23084
+MD5sum: 3e857642ba11019105b9b760e45365b6
+SHA1: 56742e4b4356e3c27f7392724957a3f131430dbf
+SHA256: 3310b3c9142c2901d5e97295273f8b8fec1feed273f580455e3096bf0959e3d3
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas markup syntax
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component gives access to the Gambas markup syntax generator.
+
+Package: gambas3-gb-media
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 124
+Depends: libc6 (>= 2.4), libglib2.0-0t64 (>= 2.32.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-media_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 32344
+MD5sum: 1549e51c4d6b84c7db40a902ac4d642b
+SHA1: 14c0f084bea94100dd1db110e514efba23667eb1
+SHA256: 09c186bd50c427a37fa036b242a5444fd04db45b147663971d893150ce9ef677
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas media component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component is a simplified interface to the GStreamer library.
+
+Package: gambas3-gb-media-form
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 60
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-media (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-media-form_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 19658
+MD5sum: eb9e15300a0e4947e75f2624f5f1ff97
+SHA1: 57315f22309c254b6676a3a52ab4e369b23d6113
+SHA256: 8b7f6394b0d9d4c784fd7878044df7b36996fa7435fdeb69b3025578aae69fe9
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas media player component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component implements a media player control.
+
+Package: gambas3-gb-memcached
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-memcached_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 14246
+MD5sum: 1c8e9f201b214b0cf8ccdc196ddaa7c3
+SHA1: d8de17deb8736033b30ea7d3cfe9e3d74faa4602
+SHA256: 1389113e2db7c2a0cdba6fbbab3843adfecd41a75a85a2f14a1cd966a066347d
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas memcached client
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides a memcached client.
+
+Package: gambas3-gb-mime
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 61
+Depends: libc6 (>= 2.4), libglib2.0-0t64 (>= 2.12.0), libgmime-3.0-0t64 (>= 3.0.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-mime_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 15712
+MD5sum: 30d2a652edae431d89b0a68914ab3eac
+SHA1: 0dbf88e09f56090b56c6469c59447b56b0cba212
+SHA256: 4ecd4436f6c9e21cdf6a95a34c2fe1d974909ca974fef6d347efd7396d242c72
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas MIME message management
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This components allows to parse a string and converts it to a MIME message and the reverse.
+
+Package: gambas3-gb-mongodb
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 78
+Depends: libbson-1.0-0t64 (>= 1.26.0), libc6 (>= 2.4), libmongoc-1.0-0t64 (>= 1.26.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-mongodb_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 24086
+MD5sum: d17f1f9600449b29996eed3e1be7202e
+SHA1: 641b2d5aeae699a13f79975d03809c462c4586e4
+SHA256: 367967adee4b1e04ade81068a35fdc0f1c4056dcc518bc612cee8a255405b0aa
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas MongoDB component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package allows you to access MongoDB databases.
+
+Package: gambas3-gb-mysql
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 113
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db-mysql (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-mysql_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 32874
+MD5sum: c8578bf28bd39437c435335265b48233
+SHA1: 8f7da46c6dfb18c8839d656f7c16750de2ebdb4a
+SHA256: 0e342d81bddcd5b5db9855cda177d4d95b152e5050179c0395945251a1a45419
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas MySQL component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides MySQL utilities on top of the MySQL driver.
+
+Package: gambas3-gb-ncurses
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 83
+Depends: libc6 (>= 2.4), libncursesw6 (>= 6), libtinfo6 (>= 6), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-ncurses_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 21552
+MD5sum: 472b9995374ca821106e12e93b7f3f41
+SHA1: 7bdbb991c909dec958e80b05c6c9936f93cd4f64
+SHA256: 8d958e9757d8e510c8cae8dbe8fb7f7e244220e9d1f4ceee321acc8c56bb0039
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas NCurses component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to use the NCurses library.
+
+Package: gambas3-gb-net
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 121
+Depends: libc6 (>= 2.34), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-net_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 38590
+MD5sum: 344d280bf56cb86480d2e2b213572ae3
+SHA1: 91e320ed528aa683c7fb3941aa7ebb96259f4afd
+SHA256: f337ede0627a0b89049af9589db6a7dc63130b882b2bff5a182e2c76d47d6201
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas networking component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to use TCP/IP and UDP sockets, and to access any serial ports.
+
+Package: gambas3-gb-net-curl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 130
+Depends: libc6 (>= 2.33), libcurl3t64-gnutls (>= 7.16.2), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-net-curl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 38230
+MD5sum: f909960cc03cc13fb7a238a69af9e93b
+SHA1: a587e6e030c255689bcaea818ec5354b358b61a6
+SHA256: 74460e6a1897d9a2ef342170e547351af2d7008ecef1b3ee55223eea77fcc44a
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas advanced networking component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows your programs to easily become FTP or HTTP clients through the libcurl library.
+
+Package: gambas3-gb-net-pop3
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 61
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-mime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-net-pop3_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 20866
+MD5sum: 6b71d31a8b68cc9997cc16812e9daeb0
+SHA1: 102467dd058f62a35010945d1a32b30ba56609e1
+SHA256: 033a38a96f734bd42db5aee25eb6995cddc1742e03b8efdca3f73920a9383f11
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas POP3 client implementation
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component retrieves mails using the POP3 protocol.
+
+Package: gambas3-gb-net-smtp
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 70
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-net-smtp_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 23252
+MD5sum: 57a0d3fee54533ed3c2eace756bd124d
+SHA1: 59d963cf2883c952f28b5b6faf1c849ef4893faa
+SHA256: af7a0e4d83a1557edfa2d25463562547801b94bc130995579ca9280844f1f258
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas smtp protocol component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows sending emails using the SMTP protocol.
+
+Package: gambas3-gb-openal
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 103
+Depends: libalure1 (>= 1.2), libc6 (>= 2.4), libopenal1 (>= 1.14), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-openal_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 23436
+MD5sum: 111fc37a837b67592b7391dd923bf623
+SHA1: 2c56c051a21dee4840d7efd0e63da69aa57306a3
+SHA256: bf97e372e3538f1dfd78e1a625f9354d9e0888e6a86cc4a0e1c7cc4c21c63b6f
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas OpenAL component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an interface to the OpenAL library.
+
+Package: gambas3-gb-opengl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 189
+Depends: libc6 (>= 2.4), libepoxy0 (>= 1.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-opengl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 37300
+MD5sum: 780c311e049c8f172aa141251670bf4d
+SHA1: 5770fa06e13baea1bb7d5bf6778ffd9555ae7627
+SHA256: 8ca96a040f25910a6bf30881158e709a8bf5cb7ef648c21a0aa4eeeb7994bc18
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas OpenGL component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to do 3D programming with OpenGL.
+
+Package: gambas3-gb-opengl-glsl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 76
+Depends: libc6 (>= 2.4), libepoxy0 (>= 1.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-opengl-glsl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 15770
+MD5sum: 7364ffa7c1dabd41c7c12183fe703dae
+SHA1: 7f8089422a73947c7e939c79a0c1460b3c612f7f
+SHA256: 7195f8a9f69b83fb05f1b96a626fbf63af19f2598f38d8363aa54bf2e94a286f
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas OpenGL shaders management
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides access to the OpenGL shaders.
+
+Package: gambas3-gb-opengl-glu
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 64
+Depends: libc6 (>= 2.4), libglu1-mesa | libglu1, gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-opengl-glu_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 15428
+MD5sum: 669e7f5f0fa703a953b026223302e39f
+SHA1: 00fb2f9df5c294cf7aba1d09b7208ea39827f599
+SHA256: 98d06c7a2e4ec96bf15b8eaff024ff6af6b8ada896d59df4c557033e1967bbc8
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas OpenGL utility routines
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ "This component provides access to the OpenGL utility routines.
+
+Package: gambas3-gb-opengl-sge
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 54
+Depends: libc6 (>= 2.14), libgl1, gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-opengl-sge_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 13708
+MD5sum: e1997b055da797c4a26154e2d0b82c4b
+SHA1: 746ae23877ea1ac21b7fbca028925848ac841184
+SHA256: 453faef7d83d2b0135f71a427c94539f388ba371e2463b50619a73d211a4f157
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas simple OpenGL game engine based on MD2 format
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides a simple game engine based on OpenGL and MD2 format.
+
+Package: gambas3-gb-openssl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 76
+Depends: libc6 (>= 2.4), libssl3t64 (>= 3.0.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-openssl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 21144
+MD5sum: 8bf4173fd526b9edc6d91e7f561a55ff
+SHA1: df8b8e34ed5d74b3f88de27b04b4497c2a577d9c
+SHA256: 586067475e184b1e5e196f862992ec252d42d48c4823e3daa385fef640149d75
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas OpenSSL component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This components provides the cryptographic functions available in OpenSSL.
+
+Package: gambas3-gb-option
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-option_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 12064
+MD5sum: cd8c149b96eb2dee039a2f52012dad30
+SHA1: 0c9646bac3afb8b1abead159b40c172c2380c9d2
+SHA256: 86e043c7c637d0c673b6e3fcbf092725ceb925264b997d46a9b0011dfb369e5b
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas option parser component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides a parser for the program options.
+ This component is deprecated.
+
+Package: gambas3-gb-pcre
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 54
+Depends: libc6 (>= 2.4), libpcre2-8-0 (>= 10.22), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-pcre_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 14112
+MD5sum: 580de1b36a3c8dabe43e48c381aae6a3
+SHA1: b52e44e3e392dcf8e379693950dde0091c84483f
+SHA256: 069f099881a65c39498112aec8cc0b49d039a12a45249dd0837c7af0b276113f
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas regular expressions component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to use Perl compatible regular expressions through the 'libpcre' library.
+
+Package: gambas3-gb-pdf
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 82
+Depends: libc6 (>= 2.38), libpoppler134 (>= 24.02.0), libstdc++6 (>= 5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-pdf_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 23196
+MD5sum: 78211f6ed8b1f1365893794476a96e44
+SHA1: 0ea900cf9b429a549e069b622a621d27f42c628b
+SHA256: e4ba2165af4229b909dbb3e24f24d5accfcbcb71ac1912fdb02a0aaa496bd9fe
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas PDF component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an interface to the Poppler library.
+ This component is deprecated.
+
+Package: gambas3-gb-poppler
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 73
+Depends: libc6 (>= 2.14), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.32.0), libpoppler-cpp0t64 (>= 24.02.0), libpoppler-glib8t64 (>= 0.85.0), libstdc++6 (>= 13), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-poppler_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 18132
+MD5sum: 6b6eaa26c4fc42ec5c46e095cd8bf0fb
+SHA1: b7537885c7bcf25627b997486e0a357015e89764
+SHA256: 4f9c2166f705686f758d0bec42b5a953dc1ec849fd53412012a2cbcad94a58a9
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Poppler component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an interface to the Poppler library.
+
+Package: gambas3-gb-qt5
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 863
+Depends: libc6 (>= 2.38), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.15.1) | libqt5gui5-gles (>= 5.15.1), libqt5printsupport5t64 (>= 5.0.2), libqt5svg5 (>= 5.6.0~beta), libqt5widgets5t64 (>= 5.15.1), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 4.1.1), libx11-6, gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Breaks: gambas3-gb-qt5-wayland, gambas3-gb-qt5-x11
+Replaces: gambas3-gb-qt5-wayland, gambas3-gb-qt5-x11
+Filename: ./gambas3-gb-qt5_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 318504
+MD5sum: fc3ce9dcaa1957b0e1ad6618f7a74921
+SHA1: 760931607d6ea8711f7f3a5d649fae4eae8ede8c
+SHA256: 554933eac8f50e1c12a1336fd2eb838c54a92061508b3a97db18573ec57b8dfa
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Qt5 GUI component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component includes the Gambas QT5 GUI component.
+
+Package: gambas3-gb-qt5-ext
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 84
+Depends: libc6 (>= 2.4), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-qt5-ext_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 20286
+MD5sum: 50d789fe52a1a6989ee8ba35db976c49
+SHA1: d4a1378f747930c9a9213c7396b7866aa7ffdd8b
+SHA256: a7df4af8ab92a15dea99f349af6e301605ec5e4061709f6e56938b62265286d0
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas QT5 toolkit extensions
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides extended QT5 controls.
+
+Package: gambas3-gb-qt5-opengl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 55
+Depends: libc6 (>= 2.2.5), libqt5core5t64 (>= 5.15.1), libqt5widgets5t64 (>= 5.4.0), libstdc++6 (>= 4.1.1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-qt5-opengl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 12222
+MD5sum: 69b00e8c833da830c3e08f4ec3c68416
+SHA1: 84f51b0fa6bc371c463a04dbaa4aaae3c5f8da38
+SHA256: 590233120946bb8c14721bf2c821ebd55149805d2d3b748fc1f3d3a4cd82d362
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas OpenGL component with QT5 toolkit
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you integrate OpenGL in QT5 applications.
+
+Package: gambas3-gb-qt5-webkit
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 161
+Depends: libc6 (>= 2.38), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5network5t64 (>= 5.0.2), libqt5webkit5 (>= 5.212.0~alpha3), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-qt5-webkit_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 39126
+MD5sum: e33f0bd2fd1669cd896c0144bfc62ee3
+SHA1: 8e71f087180697291a2e07e423240c8635fb7282
+SHA256: 8cc59b065143d6866b70fa13da75d672331acbc721fc9c8dc6718a1f7b0eca02
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas QT5 WebKit component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to use the old WebKit browser component from Qt5.
+
+Package: gambas3-gb-qt5-webview
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 93
+Depends: libc6 (>= 2.4), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5webenginecore5 (>= 5.14.1), libqt5webenginewidgets5 (>= 5.14.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt5 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-qt5-webview_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 24540
+MD5sum: 75cf1b11a62581aebb5443a3c7b23045
+SHA1: 908e08718ec26f9df50eeb1e4ba170a4d59a76aa
+SHA256: 62338d56065d8bafdb0e9dcfc8072653e68d9c46b42679b95765309ffa8970d3
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas QT5 web browser component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to use the new WebKit browser component from Qt5.
+
+Package: gambas3-gb-qt6
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 975
+Depends: libc6 (>= 2.38), libqt6core6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.3.0), libqt6printsupport6t64 (>= 6.1.2), libqt6svg6 (>= 6.2.0), libqt6widgets6t64 (>= 6.2.0), libstdc++6 (>= 5), libx11-6, gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Breaks: gambas3-gb-qt6-wayland, gambas3-gb-qt6-x11
+Replaces: gambas3-gb-qt6-wayland, gambas3-gb-qt6-x11
+Filename: ./gambas3-gb-qt6_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 365812
+MD5sum: c1fc02c115c8f4ec77f4a364b78d9e6e
+SHA1: 2c41ea6eb59b0841c15fd3f24eff7822544304c0
+SHA256: 58e7585510b1cbc8121f4b1d9267ef3ccbf17bd9c8750ed78721360dda170a77
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Qt6 GUI component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component includes the Gambas QT6 GUI component.
+
+Package: gambas3-gb-qt6-ext
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 84
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.1.2), libqt6widgets6t64 (>= 6.1.2), libstdc++6 (>= 5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt6 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-qt6-ext_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 20614
+MD5sum: ecd2c8c48bb7d6a6dfccbd6511b72c4f
+SHA1: d59deb43618a18ee6dd9842d393e9fc139af5bad
+SHA256: fd96fb57b98fd11fc349968b02b44681b171d6f8088e7c8fda387a1d5b9294ec
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas QT6 toolkit extensions
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides extended QT6 controls.
+
+Package: gambas3-gb-qt6-opengl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 55
+Depends: libc6 (>= 2.2.5), libqt6core6t64 (>= 6.4.0), libqt6openglwidgets6t64 (>= 6.1.2), libqt6widgets6t64 (>= 6.1.2), libstdc++6 (>= 5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt6 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-qt6-opengl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 12350
+MD5sum: 4f9980e8978cf0ed1cd9d0c6a13fb739
+SHA1: b68d24cdad8af127a9b6ab5b260a90803d2f934b
+SHA256: f01e23d7c2f1e936a3968a47396b8193bf55d1482e8a9dd4b13d56cfcdf1ab58
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas OpenGL component with QT6 toolkit
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you integrate OpenGL in QT6 applications.
+
+Package: gambas3-gb-qt6-webview
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 109
+Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.4.0), libqt6gui6t64 (>= 6.1.2), libqt6webenginecore6 (>= 6.2.2), libqt6webenginecore6-bin (>= 6.2.2), libqt6webenginewidgets6 (>= 6.2.2), libqt6widgets6t64 (>= 6.1.2), libstdc++6 (>= 5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-qt6 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-qt6-webview_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 28116
+MD5sum: d7778f252bebdf6ef0cd7a4aafaf826d
+SHA1: 03a705b53b172f29e5044c88f8a81562de639ad5
+SHA256: debf4cd428551c38b27b73f5f5e1922838026667b639a491696a970147864497
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas QT6 web browser component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to use the WebKit browser component from Qt6.
+
+Package: gambas3-gb-report
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 443
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-report_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 110768
+MD5sum: 151f5449f338e6082161ea543d06dc76
+SHA1: deee4117eddf9765a4dafcfe5ee9c04c297cbc52
+SHA256: eea96e7e0e92f51ec309e5895acb6721ef7aeeccdc8d8f7fc07e257ba443d395
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas report component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component gives the tools and methods to create reports using Gambas.
+ This component is deprecated.
+
+Package: gambas3-gb-report2
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 371
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-report2_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 103186
+MD5sum: a7e15c1c3c0cfb6c13b4447474f0f8da
+SHA1: b44d413f553394839740a14bb5bd2f0cea19a6e8
+SHA256: df2c54424b8ff06f21178736f7b367e2c47b8d3a831f3aa846e9262a5dce2949
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas report component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component is a new and better implementation of the reporting component.
+
+Package: gambas3-gb-scanner
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 54
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), sane-utils
+Filename: ./gambas3-gb-scanner_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 18636
+MD5sum: 80dab5946b414f188940572091c82b12
+SHA1: c58e1db00c8e826f7ab89ae875ed8b05d6488f2c
+SHA256: a435be20c7d15e4cf913eef03006dd2137aff6a66cc51153cb6f16f475c359af
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas frontend to scanimage provided by the SANE toolkit
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides a frontend to scanimage provided by the SANE toolkit.
+
+Package: gambas3-gb-sdl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 140
+Depends: libc6 (>= 2.14), libgl1, libglew2.2 (>= 2.2.0-4build1), libsdl-ttf2.0-0, libsdl1.2debian (>= 1.2.15), libstdc++6 (>= 13.1), libx11-6, libxcursor1 (>> 1.1.2), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image-io (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-sdl_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 39612
+MD5sum: 296aec3d6733257902a6d64eb5ebc6fa
+SHA1: e1ea22db7d80d25db1ba8f7218c153f7ed666957
+SHA256: e64d9ebd6201db995753e4fcd018dfa2ee1e19a99aeff141c989ca99fcd5f6b1
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas SDL1 component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an interface to the SDL1 library.
+ This component is deprecated.
+
+Package: gambas3-gb-sdl-sound
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 62
+Depends: libc6 (>= 2.29), libsdl-mixer1.2 (>= 1.2.12), libsdl1.2debian (>= 1.2.15), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-sdl-sound_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 16638
+MD5sum: 1967052813a099ed9008a943736f76e6
+SHA1: 936e309b38cb726ada30b3dc4b2672be0cb4664f
+SHA256: 9df26027849ce11cd7faf9084dfe9a8ffde3676d25275fff81f4764b1f95ba11
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas SDL1 sound component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component is an interface to sound part of the SDL library.
+ This component is deprecated.
+
+Package: gambas3-gb-sdl2
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 113
+Depends: libc6 (>= 2.4), libsdl2-2.0-0 (>= 2.0.12), libsdl2-image-2.0-0 (>= 2.0.5), libsdl2-ttf-2.0-0 (>= 2.0.15), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-sdl2_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 30418
+MD5sum: 83d7c93c773e712569cb9baf4d8dcd6d
+SHA1: adb48dd6558dcf598c4db37954142fb7011233cf
+SHA256: 6e47ac1da4dddd4d13ad3db0765a711f590a82a43887fa98678a9d36b2332172
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas SDL2 component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an interface to the SDL2 library.
+
+Package: gambas3-gb-sdl2-audio
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 57
+Depends: libc6 (>= 2.4), libsdl2-2.0-0 (>= 2.0.12), libsdl2-mixer-2.0-0 (>= 2.6.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-sdl2-audio_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 15530
+MD5sum: 75175b8b1217e736cd0c3c98a1c4f1e9
+SHA1: 32887b982ce6f207102402f7ca9b168eb30d8c19
+SHA256: a812731f393d83de927dc962d52d1f7fbb30eca80e752b1b92d3836910eee8ec
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas SDL2 audio component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component is an interface to the SDL2 mixer library.
+
+Package: gambas3-gb-settings
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 54
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-settings_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 20168
+MD5sum: 03d6785b1efc0aaae7cb696cd648c10e
+SHA1: 53771873ef6dc5a2724e47c1c33c168127a0a69d
+SHA256: 7e90a6e6697e83153b03863812c9de579db3ac2b01b3ad940f56136ed90854bf
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas application settings management
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides standard management of application settings files.
+
+Package: gambas3-gb-signal
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 49
+Depends: libc6 (>= 2.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-signal_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 11748
+MD5sum: 6fdb0456e4b80aa2ba0a12c0830a8ade
+SHA1: c6e4876326dc3c808c1c5c11f85a10e6d30a2bc0
+SHA256: 8d15bde14c7a2dd38d1ba9a80cb3eb34233ece8ea2a087824067db4ea93585ba
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Unix signals management library
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package allows to catch, manage and send Unix signals.
+
+Package: gambas3-gb-term
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 72
+Depends: libc6 (>= 2.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-term_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 15540
+MD5sum: 18e760ac635640eaad601b807a4b0e08
+SHA1: 5be06a8e6e9e9f81fdc744aee3d903a6406c8c30
+SHA256: b65830fc9571534abeec2530386eb1ec7ff9bd3c63421473a76391974780e075
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas terminal management
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ "This component provides an interface to the virtual terminal system routines.
+
+Package: gambas3-gb-term-form
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 188
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-term (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-term-form_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 57590
+MD5sum: 002d4fdf85057526b8c735417cb9dd33
+SHA1: d2afe8ae09e2e8ab59cb33f04a38239303701723
+SHA256: 675dfc9552174c1b52c283e430c861bbda97be507fa77f674aca3a651f7d6fdd
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GUI terminal applications component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to develop GUI applications running in a terminal.
+
+Package: gambas3-gb-util
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 214
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-util_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 58250
+MD5sum: 6da1dbdfa0226312918d6d3447d808e5
+SHA1: 236bb39208452d485d77701a0066f82fa3a77e93
+SHA256: b7af85cc28e96459b437eacb5a0d5b4c525685e3af68301be949b12676c98568
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas interpreter utility routines component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides utility functions to the interpreter.
+
+Package: gambas3-gb-util-web
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 77
+Depends: libc6 (>= 2.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-util-web_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 26004
+MD5sum: 7d5f5a7b202ead53d8e570a23a86189e
+SHA1: ae5d7b5e67c100d3b47b92731ff13a590a49c08f
+SHA256: 0f373fa170cab27e17f80b2509aefc1a03d8bb7c048c86e406f969127bc53fdc
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas web utility routines component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides utility functions to web applications.
+
+Package: gambas3-gb-v4l
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 81
+Depends: libc6 (>= 2.33), libjpeg8 (>= 8c), libpng16-16t64 (>= 1.6.2), libv4lconvert0t64 (>= 0.5.0), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-v4l_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 23264
+MD5sum: ad357d8f43fde930342133ba1f7b7dbd
+SHA1: 3cd034c0103c4d1bbfa4dd913c8d6fdb43e60e1a
+SHA256: b9d9ac0a2c44e0f78abdcca24629377e1a93f7f64d256dd0b2e3578ab789d63c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas video for Linux component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to use Video4Linux.
+ This component is deprecated.
+
+Package: gambas3-gb-vb
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.29), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-vb_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 12860
+MD5sum: 351502a594f3fe35536332e878617e4e
+SHA1: d993f9a919b8c853a75a98e9a9b11ca38cae7898
+SHA256: a0fd6538dbb9181d980ab36d3595143eb63496849e0f206c33eb58fe3e24540b
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas Visual Basic(tm) compatibility component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides compatibility with some MS Visual Basic functions.
+
+Package: gambas3-gb-web
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 119
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util-web (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-web_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 39010
+MD5sum: 81d12bb8381cc714f495dd487ca20376
+SHA1: aa08ea3f8089c7751760a0e8a49da328473415f4
+SHA256: 7ed4ff5486bd5c58ff3e78a854b5a98178ce05b86ea7e72c8969fc176715b5e2
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas CGI for web applications
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to make CGI web applications with an ASP-like interface.
+
+Package: gambas3-gb-web-feed
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 96
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-web-feed_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 27146
+MD5sum: dcff00136dd57ae11b6a0ba7a6943437
+SHA1: e2b2c8c793e719e3aa9ae04e3bbf9bdf9a2001c9
+SHA256: 4978c0940caa660d9390b642b1a91947f3d1c999b6db4e74c4b504f379aac1ce
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas web feed parser and generator
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This components provides a web feed parser and generator.
+
+Package: gambas3-gb-web-form
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 437
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util-web (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-web (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-web-form_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 135602
+MD5sum: 9d6d97ceb2580e090902543527182a4e
+SHA1: c1a9a14dbfe261ca9d2eb03649b62c699ea13e08
+SHA256: 8eebf888fb73fbabc9003f4da3781e5625b581249127fc0a1f8c96ea91ad10eb
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas web applications GUI component (deprecated)
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to write web applications almost the same way you write desktop applications.
+ This component is deprecated.
+
+Package: gambas3-gb-web-gui
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 728
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-signal (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util-web (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-web (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-web-gui_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 249072
+MD5sum: fc833da095ae7944aa2bd057a4a60e3e
+SHA1: f9175caadf5a59664957e257af7dbb17857b49c7
+SHA256: 77b2261cdc4efefedab3baa53f48ac6b94ec6d9550c39b094b48fbc4af9e64ae
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas web applications GUI component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows you to write web applications almost the same way you write desktop applications. Sessions are managed using processes!
+
+Package: gambas3-gb-xml
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 144
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-xml_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 44570
+MD5sum: d2032542b06bfca0b372bfe382e8618c
+SHA1: 1fbd7e8188bfb945111061470327062d4312e015
+SHA256: eb483614afceb11ef78749472dbb53a5390beab3bf6418852cc4e64acc07b66e
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas XML component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component allows to deal with XML files.
+
+Package: gambas3-gb-xml-html
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 68
+Depends: libc6 (>= 2.14), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-xml-html_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 18844
+MD5sum: 8d051d6a19367b7bfb1e5c44b816367f
+SHA1: 3be2683b5c551cf31ebd6c2bf4503a287ec19046
+SHA256: c178722b7ab2a1f9880e7ff37e1718b55015a8a448e64e2d48918c919ac5d36d
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas HTML generator component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component provides an HTML generator based on XML.
+
+Package: gambas3-gb-xml-rpc
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 80
+Depends: gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-xml-rpc_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 23746
+MD5sum: 88cd8e47d1647ac47355aa132a343607
+SHA1: bdf470738697619a576014f25880f031f6760fba
+SHA256: 98c8b5f4a2521bb87fae017256d45584cc47fd05a3017ef9c73a2a5c655f81e1
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas XML-RPC component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This components implements XML-RPC.
+
+Package: gambas3-gb-xml-xslt
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-xml-xslt_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 11910
+MD5sum: ab57a90754ce9111d5c642233bae1cb2
+SHA1: 084e54e378447099836b1dc2ff8be99c587bc50c
+SHA256: 8de37e10055afd57b974a414c802a3e07c78a9d012a7ff88fd482d7cf235561e
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas XSLT component
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component brings the power of the libxslt libraries to Gambas.
+
+Package: gambas3-gb-xml2
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 102
+Depends: libc6 (>= 2.14), libxml2 (>= 2.7.4), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-xml2_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 25542
+MD5sum: 45098fc7192d553fd7921853621b6d9d
+SHA1: 050d20a2d712d529d3de4fd1c8db3ebdf96864c4
+SHA256: f9586f80aac0d974d728bc7f66f01fe2613fde1eba77f9d5177fedfff0ce36a0
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: XML component based on 'libxml2' library
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component deals with XML files through the 'libxml2' library.
+
+Package: gambas3-gb-xml2-xslt
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 47
+Depends: libc6 (>= 2.4), libxslt1.1 (>= 1.1.25), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-xml2 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gb-xml2-xslt_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 10104
+MD5sum: b1247c7aadd9f08f755d00a92f2df55b
+SHA1: 6ef188bda784589b3a2bccaa3a8f507f62153939
+SHA256: c6f91b0568ce02b28c3f2cbc21719c2f5ddb3c54b770f53b109fa47dc978140a
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: XSLT component based on 'libxml2' and 'libxslt' libraries
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This component apply XSLT transformations to XML documents through the 'libxslt' library.
+
+Package: gambas3-gui
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 21
+Depends: gambas3-gb-gtk (>= 3.22.99+git.20261223.d32c5365-1westwood1) | gambas3-gb-gtk3 (>= 3.22.99+git.20261223.d32c5365-1westwood1) | gambas3-gb-qt5 (>= 3.22.99+git.20261223.d32c5365-1westwood1) | gambas3-gb-qt6 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gui_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 7582
+MD5sum: f5ae94d77ca5ec6cba402eb7b524bf29
+SHA1: ac1118cd50f33ce22cb70d81812958a29faed25c
+SHA256: c658e4948d4e36c8dee311ab56b738108c675d6411a4b95bdc1aab454cefbe19
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GUI metapackage
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package doesn't include anything: it is a metapackage that installs one of the GUI component packages.
+
+Package: gambas3-gui-opengl
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 21
+Depends: gambas3-gb-gtk-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1) | gambas3-gb-gtk3-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1) | gambas3-gb-qt5-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1) | gambas3-gb-qt6-opengl (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gui-opengl_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 7598
+MD5sum: 987dcb39fe081ca04d0088d050de2a83
+SHA1: 78699009d37a88d6fc868fa88c3474ad20c2b555
+SHA256: 4d70696dbd646e031888724fe3d1a366745208286c3f6780a79251f566f69d6c
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GUI OpenGL metapackage
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package doesn't include anything: it is a metapackage that installs one of the GUI OpenGL component packages.
+
+Package: gambas3-gui-webview
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 21
+Depends: gambas3-gb-gtk3-webview (>= 3.22.99+git.20261223.d32c5365-1westwood1) | gambas3-gb-qt5-webview (>= 3.22.99+git.20261223.d32c5365-1westwood1) | gambas3-gb-qt6-webview (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-gui-webview_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 7592
+MD5sum: 6094e25c7a63dc589f0584c8203acf45
+SHA1: e5b5c01607f8b2cc3494d11090d8995e74dea04b
+SHA256: 2d4e16880cdab746026b26982856388455d4c0532b28b097ce41e26de794e0d1
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas GUI webview metapackage
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package doesn't include anything: it is a metapackage that installs all one of the GUI webview component packages.
+
+Package: gambas3-ide
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood2
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 7114
+Depends: debhelper, fakeroot, gettext, rpm, tar, wget, makepkg, gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-dev-tools (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gui-webview (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2 (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-db2-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-desktop (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-dialog (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-editor (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-htmlview (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-mdi (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-print (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-stock (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-form-terminal (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-highlight (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-image (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-markdown (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-net-curl (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-pcre (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-settings (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-signal (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-term (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-util-web (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-clipper2 (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Filename: ./gambas3-ide_3.22.99+git.20261223.d32c5365-1westwood2_all.deb
+Size: 2543698
+MD5sum: f5935fdd34e3298972f9042e006bf188
+SHA1: 88fc1534b03860725d3e52c4b0df1ed1f58bbe13
+SHA256: 7e559987cb04e78085cc010ac72c00a0461a569b5ac5ae416b7b982728475250
+Section: devel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Visual development environment for the Gambas programming language
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package includes the Gambas Development Environment.
+
+Package: gambas3-runtime
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: amd64
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 3502
+Depends: libc6 (>= 2.39), libffi8 (>= 3.4)
+Conflicts: gambas3-gb-gui, gambas3-gb-gui-opengl
+Breaks: gambas3-gb-hash, gambas3-gb-jit
+Replaces: gambas3-gb-hash, gambas3-gb-jit
+Filename: ./gambas3-runtime_3.22.99+git.20261223.d32c5365-1westwood1_amd64.deb
+Size: 986074
+MD5sum: 2c068cdb1cafa0228d340f015d8f115f
+SHA1: 845ccdfd0ebed6b99ca9c0dc1ab1d9bfce5e1a2f
+SHA256: c97221c121454a9b9ed31a41eeb019da1cead12d288d1aaf07c289cdc7770d52
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas runtime interpreter
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package includes the Gambas interpreter needed to run Gambas applications, and some components having no dependency except the 'libc' system library.
+
+Package: gambas3-scripter
+Source: gambas3
+Version: 3.22.99+git.20261223.d32c5365-1westwood1
+Architecture: all
+Maintainer: Willy Raets <gbWilly@protonmail.com>
+Installed-Size: 301
+Depends: gambas3-dev-tools (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-gb-pcre (>= 3.22.99+git.20261223.d32c5365-1westwood1), gambas3-runtime (>= 3.22.99+git.20261223.d32c5365-1westwood1)
+Breaks: gambas3-script (<< 3.15.0)
+Replaces: gambas3-script
+Filename: ./gambas3-scripter_3.22.99+git.20261223.d32c5365-1westwood1_all.deb
+Size: 96988
+MD5sum: e111f88284545c96b8b9586032624561
+SHA1: 463054447744c5f7de6a3c18cd1c613e77d39161
+SHA256: fd608e9cdf8dbbd908767fea661b47584ea95d2057973f43d51443f2e55874a1
+Section: libdevel
+Priority: optional
+Homepage: https://gambas.sourceforge.net
+Description: Gambas scripter
+ Gambas is a free development environment and a full powerful object-oriented language and development platform based on a fast Basic interpreter with optional just-in-time compilation, as easy as Visual Basic™ was.
+ .
+ This package includes the scripter program that allows to write script files in Gambas and to serve Gambas webpages when run with another name.
+
