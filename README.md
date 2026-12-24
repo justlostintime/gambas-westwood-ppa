@@ -13,7 +13,7 @@ unofficial build, not made by the Gambas project.
 | **AppImages made by the IDE** | not compressed with the current development version of appimage-builder | compressed with gzip, less than half the size in our test |
 | **`Quit` in a `Catch`** of a `Fast` function | can abort with "Stack mismatch in JIT function", depending on the C compiler and its options | fixed |
 | **`Quit` in a `Try`** of a `Fast` function | is ignored, the program goes on | quits |
-| **Memory in `Fast` functions** | the text, object or variant returned by a function is lost after an error, or in the condition of an `If`, `While` or `Select` | always freed |
+| **Memory in `Fast` functions** | the text, object or variant returned by a function is lost after an error, or in the condition of an `If` or `While` | always freed |
 
 - Programs run without a C compiler. The IDE still installs gcc, because the tools it uses to make packages need it.
 - To use gcc for the JIT as in standard Gambas, install it and set the environment variable `GB_JIT_CC=gcc`.
