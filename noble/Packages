@@ -533,16 +533,16 @@ Description: Gambas sqlite3 driver database
 
 Package: gambas3-gb-dbus
 Source: gambas3
-Version: 3.22.99+git.20261224.6131b9bd-1westwood1
+Version: 3.22.99+git.20261224.6131b9bd-1westwood5
 Architecture: amd64
 Maintainer: Willy Raets <gbWilly@protonmail.com>
-Installed-Size: 142
+Installed-Size: 125
 Depends: libc6 (>= 2.4), libdbus-1-3 (>= 1.9.14), gambas3-runtime (>= 3.22.99+git.20261224.6131b9bd-1westwood1), gambas3-gb-dbus-trayicon (>= 3.22.99+git.20261224.6131b9bd-1westwood1)
-Filename: ./gambas3-gb-dbus_3.22.99+git.20261224.6131b9bd-1westwood1_amd64.deb
-Size: 42802
-MD5sum: 9d80168b7de154aad8a9efe833ec8cbf
-SHA1: a769126c8f71c61115bd3ddb6ac177927429a59f
-SHA256: 69be8346fe549c7371106787af3b71268409a882889cfd071786790bd3276ea3
+Filename: ./gambas3-gb-dbus_3.22.99+git.20261224.6131b9bd-1westwood5_amd64.deb
+Size: 39836
+MD5sum: 1a3fa6c3e3212b51492b58cc5e2dae63
+SHA1: ac4468d23ea7cc265dcae3f4475d8278a9b4b78f
+SHA256: c40010cc2c44e9354bffb41bd70b27665ef2a09060011d3b13f44ac37eb0fdc5
 Section: libdevel
 Priority: optional
 Homepage: https://gambas.sourceforge.net

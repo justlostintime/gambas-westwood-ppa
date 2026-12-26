@@ -15,6 +15,7 @@ unofficial build, not made by the Gambas project.
 | **`Quit` in a `Try`** of a `Fast` function | is ignored, the program goes on | quits |
 | **Memory in `Fast` functions** | the text, object or variant returned by a function is lost after an error, or in the condition of an `If` or `While` | always freed |
 | **Waiting for a process** inside the `Read` event of another process | can crash the program, since the Gambas master of 24 December 2026 | fixed |
+| **D-Bus objects made with Gambas** (`gb.dbus`) | methods that return a type defined in the program are missing from the description other programs read, so some calls from Python fail; GLib rejects the description of an object that has signals with arguments | complete and valid |
 
 - Programs run without a C compiler. The IDE still installs gcc, because the tools it uses to make packages need it.
 - To use gcc for the JIT as in standard Gambas, install it and set the environment variable `GB_JIT_CC=gcc`.
